@@ -4,4 +4,4 @@ index page for the latest version
 <br>
 
 ## Tools:
-- Object/Collection Isolator
+- [ Object/Collection Isolator ]( https://github.com/Valery-AA/AlxOverHaul/wiki/Object-Collection-Isolator )
