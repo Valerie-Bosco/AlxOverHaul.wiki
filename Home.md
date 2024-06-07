@@ -1,6 +1,7 @@
-## Welcome to the AlxOverHaul wiki!
-
-This is the landing page for the documentation index
+# Welcome to the AlxOverHaul wiki!
+index page for the latest version
+<br>
+<br>
 
 ## Tools:
 - Object/Collection Isolator
